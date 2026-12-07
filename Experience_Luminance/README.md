@@ -1,7 +1,5 @@
 # Expérience Luminance : Color Grading de DxO PhotoLab
 
-Mini-projet du cours *Machine Intelligence of Images* (Master 2 MVA, ENS Paris-Saclay).
-
 ## Objectif
 
 Identifier expérimentalement, en boîte noire, le comportement du curseur **Luminance** de l'outil Color Grading de DxO PhotoLab 10.3.2, dans ses quatre modes (Global, Shadows, Midtones, Highlights), puis proposer une implémentation mathématique plausible de ce comportement.
