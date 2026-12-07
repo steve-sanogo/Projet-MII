@@ -1,4 +1,4 @@
-# Projet MII — Color Grading de DxO PhotoLab
+# Projet MII : Color Grading de DxO PhotoLab
 
 Mini-projet du cours *Machine Intelligence of Images* (Master 2 MVA, ENS Paris-Saclay), réalisé en binôme sur l'outil Color Grading de DxO PhotoLab.
 
