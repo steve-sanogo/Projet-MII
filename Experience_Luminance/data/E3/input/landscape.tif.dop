@@ -1,0 +1,604 @@
+Sidecar = {
+Date = "2026-12-07T12:30:01.6876465Z",
+Software = "DxO PhotoLab 10.3.2",
+Source = {
+Items = {
+{
+Albums = "",
+CreationDate = "2026-11-27T19:43:05.6197883Z",
+IPTC = {
+}
+,
+Keywords = {
+}
+,
+ModificationDate = "2026-12-07T12:30:01.6852573Z",
+Name = "landscape.tif",
+Orientation = 1,
+OutputItems = {
+{
+CreationDate = "2026-12-07T12:26:09.4834650Z",
+Name = "landscape_global_L-40.tif",
+OutputFormat = {
+}
+,
+Uuid = "A2D4FCE0-A617-4AD6-9A48-071DADEA1DF0",
+}
+,
+{
+CreationDate = "2026-12-07T12:22:15.0772873Z",
+Name = "landscape.tif",
+OutputFormat = {
+}
+,
+Uuid = "3E9F37A3-BA36-4CFC-983B-69FD26BE8D11",
+}
+,
+{
+CreationDate = "2026-12-07T12:28:01.1543064Z",
+Name = "landscape_global_L+75.tif",
+OutputFormat = {
+}
+,
+Uuid = "725CFA52-9A82-4AD1-BFFE-BC2EE43BD467",
+}
+,
+{
+CreationDate = "2026-12-07T12:29:43.5385029Z",
+Name = "landscape_global_L-75.tif",
+OutputFormat = {
+}
+,
+Uuid = "9674DFD7-0654-4B37-9DDD-17E40D9AF687",
+}
+,
+}
+,
+ProcessingStatus = 3,
+Rating = 0,
+Settings = {
+AppliedPresetDisplayName = "6 - Aucune correction",
+AppliedPresetUniqueName = "6 - No correction",
+Base = {
+WatermarkTextOpacity = 1,
+ColorPipeline = "WideGamut",
+HighlightToningCustomHue = 0,
+ColorLookupIntensity = 100,
+ToneCurveGreenGamma = 1,
+EdgeTextureID = "fuitelum1",
+DistortionAnamorphosisKeepEntireImage = false,
+ContrastEnhancementHighlightIntensity = 0,
+ContrastEnhancementLowlightIntensity = 0,
+WatermarkTextSize = 0.05,
+HistogramActive = false,
+VibrancyIntensity = 0,
+FramingApplyToning = false,
+ColorLookupActive = false,
+InpaintingActive = false,
+LowlightToningStyle = "Gold",
+KeystoningLeftRight = 0,
+ProfileGainMapIntensity = 100,
+RedEyeLocateMode = "DetectedEyes",
+EdgeTexturingApplyToning = false,
+LocalParameters = {
+}
+,
+InpaintingMask = {
+}
+,
+NoiseChrominanceAuto = true,
+VignettedBlurTransition = 50,
+MicroContrastAuto = true,
+GrainIntensity = 100,
+KeystoningActive = false,
+ChromaticAberrationPurpleActive = false,
+KeystoningHorizon = 0,
+HSLHueSlices = {
+{
+FadeOutStart = 15.623,
+FadeOutEnd = 31.137,
+FadeInStart = 325.07,
+Saturation = 0,
+Label = "Red",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 343.759,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 41.144,
+FadeOutEnd = 50.114,
+FadeInStart = 15.623,
+Saturation = 0,
+Label = "Orange",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 31.137,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 54.533,
+FadeOutEnd = 63.109,
+FadeInStart = 41.144,
+Saturation = 0,
+Label = "Yellow",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 50.114,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 145.702,
+FadeOutEnd = 171.415,
+FadeInStart = 54.533,
+Saturation = 0,
+Label = "Green",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 63.109,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 201.099,
+FadeOutEnd = 216.152,
+FadeInStart = 145.702,
+Saturation = 0,
+Label = "Cyan",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 171.415,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 246.546,
+FadeOutEnd = 264.986,
+FadeInStart = 201.099,
+Saturation = 0,
+Label = "Blue",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 216.152,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 275.526,
+FadeOutEnd = 294.798,
+FadeInStart = 246.546,
+Saturation = 0,
+Label = "Purple",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 264.986,
+Hue = 0,
+}
+,
+{
+FadeOutStart = 325.07,
+FadeOutEnd = 343.759,
+FadeInStart = 275.526,
+Saturation = 0,
+Label = "Magenta",
+Luminance = 0,
+Uniformity = 0,
+FadeInEnd = 294.798,
+Hue = 0,
+}
+,
+}
+,
+KeystoningAutoMode = "Full",
+ColorRenderingIntent = 0,
+ExposureAutoMode = "Manual",
+NoiseDeadPixelAuto = true,
+WatermarkTextBottomMargin = 0,
+ChromaticAberrationIntensity = 100,
+ColorModeFilterIntensity = 100,
+ColorRenderingICCProfile = "",
+DistortionFocus = 128,
+SoftProofingPaperAndInk = false,
+VignettedBlurRadius = 0,
+ChannelMixerRed = 0,
+ArtisticVignettingMidFieldAttenuation = 50,
+ColorModeStyleIntensity = 100,
+HighlightToningDisableDesaturation = true,
+TexturingSeed = 0,
+LowlightToningCustomHue = 0,
+WatermarkActive = false,
+ColorRenderingDCPMode = "Adobe",
+DistortionTypeAuto = false,
+TexturingApplyToning = false,
+OutputICCProfile = "sRGB",
+WatermarkTextPosition = "Bottom",
+HazeRemovalActive = false,
+NoiseActive = false,
+InpaintingDustMasks = {
+}
+,
+ContrastEnhancementMidlightIntensity = 0,
+RedEyeCorrectionActive = false,
+BlurActive = false,
+DistortionActive = false,
+GridWarpingGrids = {
+OutputGrid = {
+}
+,
+InputGrid = {
+}
+,
+PointsPerColumn = 0,
+PointsPerRow = 0,
+}
+,
+CropActive = false,
+VignettedBlurActive = false,
+ToneCurveMasterPoints = {
+0,
+0,
+1,
+1,
+}
+,
+BlurDetails = 50,
+FramingOutside = false,
+ColorRenderingIntensity = 100,
+ChromaticAberrationSize = 4,
+LightingV3Intensity = 25,
+NoiseLuminanceAuto = true,
+ContrastEnhancementGlobalIntensity = 0,
+ColorGradingParams_Master = {
+Hue = 0,
+Sat = 0,
+Lum = 0,
+}
+,
+AnamorphosisVertical = 0,
+HighlightToningIntensity = 100,
+ToneCurveMasterGamma = 1,
+ToneCurveActive = false,
+LightingV3WhitePoint = 0,
+VignettingIntensity = 100,
+LowlightToningDisableDesaturation = true,
+HSLHueSlicesColorPipeline = "WideGamut",
+DistortionType = "Auto",
+VignettingType = "Auto",
+KeystoningKeepCenter = true,
+ChromaticAberrationSizeAuto = false,
+NoiseLuminanceContrastAuto = true,
+WatermarkTextRotation = 0,
+WatermarkImageScale = 0.15,
+ChannelMixerActive = false,
+WhiteBalanceRawTint = 0,
+AnalogFilmToneCurveMasterPoints = {
+0,
+0,
+1,
+1,
+}
+,
+ToningMode = "single",
+NoiseDetailsPreservation = 0,
+LowlightToningIntensity = 100,
+GrainSizeAuto = false,
+GrainType = "Original",
+WhiteBalanceRawPreset = "AsShot",
+ToningActive = false,
+BlurActiveAuto = false,
+HLRActive = true,
+WatermarkTextLeftMargin = 0,
+LightingV3Highlights = 0,
+ArtisticVignettingRoundness = 50,
+NoiseRemoveMoireAuto = true,
+VignettingClippingAuto = true,
+ColorRenderingType = "Original",
+LightingPriorityRegions = {
+}
+,
+WatermarkImageTopMargin = 0,
+AnalogFilmToneCurveRedPoints = {
+0,
+0,
+1,
+1,
+}
+,
+ChromaticAberrationLateralActive = false,
+KeystoningHorizonActive = false,
+VignettedBlurRoundness = 50,
+FramingActive = false,
+WatermarkImageLeftMargin = 0,
+EdgeTexturingPosition = "Random",
+ToneCurveGreenPoints = {
+0,
+0,
+1,
+1,
+}
+,
+OutputSaturatedColorsProtection = 50,
+UnsharpMaskActiveAuto = false,
+ContrastControlGroupActive = false,
+EdgeTexturingSeed = 0,
+KeystoningUpDown = 0,
+NoiseLuminanceContrast = 100,
+RedEyeEllipses = {
+}
+,
+ContrastEnhancementActive = false,
+NoiseRemoveMoireIntensity = 0,
+WatermarkTextColor = {
+1,
+1,
+1,
+}
+,
+ChromaticAberrationIntensityAuto = true,
+WatermarkImageBottomMargin = 0,
+LightingMode = "V3Slight",
+LocalParametersActive = false,
+CropRect = {
+0,
+0,
+1,
+1,
+}
+,
+AnamorphosisType = "Spherical",
+CropAuto = false,
+NoiseRemoveMoireActive = false,
+NoiseDeadPixelIntensity = 0,
+TiltShiftActive = false,
+UnsharpMaskThreshold = 4,
+DistortionUseRadialModel = true,
+AnalogFilmToneCurveBluePoints = {
+0,
+0,
+1,
+1,
+}
+,
+LightingV3RegionPriorityMode = "None",
+ColorGradingParams_Highlights = {
+Hue = 0,
+Sat = 0,
+Lum = 0,
+}
+,
+DistortionIntensity = 1,
+OutputRenderingIntent = "Perceptual",
+ColorModeFilter = "CoolTone",
+NoiseRemovalMethod = "standard",
+FramingSeed = 0,
+WatermarkImagePosition = "BottomRight",
+ToneCurveBluePoints = {
+0,
+0,
+1,
+1,
+}
+,
+ColorRenderingDCPProfile = "",
+ToneCurveRedGamma = 1,
+LightingActive = false,
+FramingScaleFactor = 0.25,
+ArtisticVignettingCornerAttenuation = 0,
+NoiseCrossTalkAuto = true,
+TextureID = "grain4b",
+KeystoningHorizonAuto = true,
+VignettingClipping = 50,
+AnalogFilmToneCurveGreenPoints = {
+0,
+0,
+1,
+1,
+}
+,
+WatermarkTextTopMargin = 0,
+ChromaticAberrationActive = false,
+GrainActive = false,
+ToneCurveBlueGamma = 1,
+ChannelMixerGreen = 0,
+DistortionKeepRatio = false,
+ChannelMixerBlue = 0,
+AnalogFilmInvertImage = false,
+VignettedBlurBlendFactor = 100,
+NoiseCrossTalkIntensity = 30,
+LightingV3MidTones = 0,
+ColorGradingParams_Shadows = {
+Hue = 0,
+Sat = 0,
+Lum = 0,
+}
+,
+WhiteBalanceRGBColor = {
+}
+,
+WhiteBalanceRGBTemperature = 5200,
+WhiteBalanceRGBActive = false,
+WhiteBalanceRawInputImageColor = {
+}
+,
+ToneCurveLuminancePoints = {
+0,
+0,
+1,
+1,
+}
+,
+WhiteBalanceRawActive = false,
+ChannelMixerMagenta = 0,
+WatermarkTextBlendMode = "Normal",
+WatermarkTextRightMargin = 0,
+LightingV2LocalContrastAmount = 0,
+ColorIntentAutoActive = true,
+WatermarkImageBlendMode = "Normal",
+UnsharpMaskIntensity = 100,
+ChannelMixerCyan = 0,
+WatermarkTextFont = "ArialMT",
+WatermarkImageRightMargin = 0,
+WatermarkImageRotation = 0,
+WatermarkImageOpacity = 1,
+NoiseLuminance = 40,
+GridWarpingActive = false,
+FrameID = "1",
+AnamorphosisRadial = 150,
+AnamorphosisActive = false,
+VignettingMidFieldIntensity = 0,
+VignettingIntensityAuto = true,
+VignettingTypeAuto = false,
+KeystoningMode = "Auto",
+VignettingActive = false,
+UnsharpMaskIntensityOffset = 0,
+UnsharpMaskRadius = 0.5,
+WatermarkText = "",
+ColorFilterActive = false,
+BlurIntensity = 100,
+ColorGradingActive = false,
+CropRatio = 0,
+HighlightToningCustomSaturation = 50,
+HighlightToningStyle = "Sepia",
+LowlightToningCustomSaturation = 50,
+ColorModeStyle = "Sepia",
+HighlighsLowlightsSeparation = 0.5,
+ColorRenderingActive = false,
+ToneCurveRedPoints = {
+0,
+0,
+1,
+1,
+}
+,
+ToneCurveLuminanceGamma = 1,
+WhiteBalanceRawTemperature = 5400,
+DehazingValue = 50,
+OPTiltShiftShouldSynchronizeLines = true,
+TexturingOpacity = 0.5,
+TiltShiftBlurShapeID = "Circular_medium",
+GrainSize = 1,
+AnamorphosisHorizontal = 100,
+TiltShiftGradient1 = {
+NoCorrectionPoint = {
+0.5,
+0.7,
+}
+,
+FullCorrectionPoint = {
+0.5,
+0.8,
+}
+,
+BlurRadius = 40,
+}
+,
+ExposureBias = 0,
+ArtisticVignettingActive = false,
+OPTiltShiftShouldSynchronizeIntensities = true,
+TexturingActive = false,
+OutputICCProfilePath = "",
+ChannelMixerYellow = 0,
+VignettedBlurCenterPoint = {
+0.5,
+0.5,
+}
+,
+SoftProofingActive = false,
+LightingV3BlackPoint = 0,
+LightingV3Shadows = 0,
+BlurSmoothTransitions = 50,
+HSLActive = false,
+SelectiveTonalControlActive = false,
+RedEyeRegions = {
+}
+,
+KeystoningKeepOriginalSize = false,
+HSLMaster = {
+Hue = 0,
+Saturation = 0,
+}
+,
+KeystoningHVRatio = 0,
+KeystoningBlendingIntensity = 100,
+ArtisticVignettingCenterPoint = {
+0.5,
+0.5,
+}
+,
+WatermarkImagePath = "",
+VignettedBlurVignetteSize = 100,
+NoiseChrominance = 0,
+ColorLookupColorSpace = "sRGB",
+ColorLookupPath = "",
+EdgeTexturingOpacity = 0.5,
+KeystoningPoints = {
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+}
+,
+AnalogFilmActive = false,
+GrainFilmFormat = "24x36",
+TiltShiftGradient2 = {
+NoCorrectionPoint = {
+0.5,
+0.3,
+}
+,
+FullCorrectionPoint = {
+0.5,
+0.2,
+}
+,
+BlurRadius = 40,
+}
+,
+ExposureActive = false,
+LocalParametersVersion = 2,
+ArtisticVignettingTransition = 0,
+EdgeTexturingActive = false,
+UnsharpMaskActive = false,
+VignettedBlurMode = "Vignetting",
+ColorModeContrast = 0,
+ColorGradingBalance = 0,
+ColorGradingParams_Midtones = {
+Hue = 0,
+Sat = 0,
+Lum = 0,
+}
+,
+}
+,
+Overrides = {
+ColorGradingParams_Shadows = {
+Hue = 0,
+Lum = -75,
+Sat = 0,
+}
+,
+ColorGradingActive = true,
+}
+,
+Version = "21.3",
+}
+,
+ShouldProcess = 2,
+Uuid = "8F280F53-A5D3-4F82-8C28-52CDF50D41BA",
+}
+,
+}
+,
+Uuid = "CCB2AF7F-CF7D-4D67-918E-B7636A078A77",
+}
+,
+Version = "21.0",
+}
+

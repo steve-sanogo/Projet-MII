@@ -1,0 +1,42 @@
+# --- Jupyter et Python ---
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# --- Données images : trop volumineuses (~650 Mo), non publiées ---
+# Les petits fichiers (CSV de la mire, réglages DxO .dop) restent publiés.
+data/**/*.tif
+data/**/*.tiff
+data/**/*.jpg
+data/**/*.jpeg
+data/Claude outputs/
+
+# --- Anciennes versions et fichiers auxiliaires locaux ---
+old/
+claude_generated/
+untitled.txt
+*.ps1
+
+# --- Résultats obsolètes d'anciennes exécutions (conservés en local uniquement) ---
+# Anciens résultats de E1 (produits par E1_complete), à la racine de results/
+results/*.csv
+results/*.png
+# Anciens résultats de E2 hors du notebook final (results/E2/complete/ reste publié)
+results/E2/e2_chroma_variations.*
+results/E2/e2_e1_isolation_check.csv
+results/E2/e2_isolation_check.csv
+results/E2/e2_lightness_metrics.csv
+results/E2/e2_lightness_residuals.csv
+results/E2/e2_lightness_residuals_chroma.png
+results/E2/e2_neutral_cumulative_check.*
+results/E2/e2_neutral_e1_check.*
+results/E2/e2_reconstruction_comparison.png
+results/E2/e2_reconstruction_errors_chroma.png
+results/E2/e2_reconstruction_metrics_selection.csv
+results/E2/e2_reconstruction_summary_selection.csv
+results/E2/e2_split.csv
+
+# --- Système ---
+.DS_Store
+Thumbs.db
+desktop.ini
