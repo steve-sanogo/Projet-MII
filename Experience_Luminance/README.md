@@ -1,4 +1,4 @@
-# Expérience Luminance — Color Grading de DxO PhotoLab
+# Expérience Luminance : Color Grading de DxO PhotoLab
 
 Mini-projet du cours *Machine Intelligence of Images* (Master 2 MVA, ENS Paris-Saclay).
 
