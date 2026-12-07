@@ -12,9 +12,9 @@ Le modèle décrit le comportement observé sur les exports de DxO ; il ne prét
 
 | Notebook | Expérience | Résultat principal |
 |---|---|---|
-| `MII-Project_E1.ipynb` | **E1 — Identification tonale** sur un dégradé de gris synthétique (32 exports, L = ±25 à ±100) | Courbe bêta sur l'échelle sRGB encodée : $V_{out} = V + \frac{L}{100} A_k V^{p_k}(1-V)^{q_k}$, 3 paramètres par mode |
-| `MII-Project_E2.ipynb` | **E2 — Identification colorimétrique** sur une mire de 144 aplats (L = ±50) | Courbe de E1 appliquée à chaque canal dans l'espace Rec.2020 (approximation de « DxO Wide Gamut ») ; ΔE00 moyen 0,13 |
-| `MII-Project_E3.ipynb` | **E3 — Validation** sur trois photographies naturelles (L = ±40, ±75), sans réajustement | ΔE00 moyen 0,17 ; écarts principalement dans les ombres profondes |
+| `MII-Project_E1.ipynb` | **E1 : Identification tonale** sur un dégradé de gris synthétique (32 exports, L = ±25 à ±100) | Courbe bêta sur l'échelle sRGB encodée : $V_{out} = V + \frac{L}{100} A_k V^{p_k}(1-V)^{q_k}$, 3 paramètres par mode |
+| `MII-Project_E2.ipynb` | **E2 : Identification colorimétrique** sur une mire de 144 aplats (L = ±50) | Courbe de E1 appliquée à chaque canal dans l'espace Rec.2020 (approximation de « DxO Wide Gamut ») ; ΔE00 moyen 0,13 |
+| `MII-Project_E3.ipynb` | **E3 : Validation** sur trois photographies naturelles (L = ±40, ±75), sans réajustement | ΔE00 moyen 0,17 ; écarts principalement dans les ombres profondes |
 
 ## Le module `dxo_luminance.py`
 
